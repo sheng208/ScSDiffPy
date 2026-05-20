@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scsdiffpy"
+version = "0.1.0"
+description = "Measure differential S-ScS time shifts between SV-like and SH-like components."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    {name = "Shicheng Sheng", email = "shicheng@mail.ustc.edu.cn"}
+]
+maintainers = [
+    {name = "Shicheng Sheng", email = "shicheng@mail.ustc.edu.cn"}
+]
+license = {text = "MIT"}
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=1.25",
+    "scipy",
+    "obspy",
+    "stdb",
+    "matplotlib",
+    "PyQt5",
+]
+
+[project.urls]
+Homepage = "https://github.com/sheng208/ScSDiffPy"
+Documentation = "https://github.com/sheng208/ScSDiffPy"
+"Bug Tracker" = "https://github.com/sheng208/ScSDiffPy/issues"
+
+[project.scripts]
+scsdiff_auto = "scsdiffpy.scripts.scsdiff_auto:main"
+scsdiff_manual = "scsdiffpy.scripts.scsdiff_manual:main"
+scsdiff_export = "scsdiffpy.scripts.scsdiff_export:main"
+scsdiff_filter = "scsdiffpy.scripts.scsdiff_filter:main"
